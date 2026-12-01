@@ -18,6 +18,16 @@ class ProjectManager {
     getDefaultProjects() {
         return [
             {
+                id: '6',
+                title: 'Scrap Paws - Multiplayer Cat Brawler (Beta)',
+                description: 'A fast-paced, anime-styled cat brawler game with a lobby system, leaderboard, and customizable fighters. Players jump into matches, climb the rankings, and dress up their own fighter, all wrapped in a colorful Japanese shrine-themed arena. Currently in beta testing.',
+                image: 'assets/ScrapPaws.png',
+                demoLink: 'https://main-portfolio-john-michael-banzuela.vercel.app/',
+                technologies: ['JavaScript', 'HTML5 Canvas', 'CSS', 'Multiplayer'],
+                category: 'web',
+                createdAt: new Date('2026-12-01').toISOString()
+            },
+            {
                 id: '5',
                 title: 'IncidentFlow - IT Incident Management System',
                 description: 'A web-based incident management platform for handling IT requests from submission through resolution. IncidentFlow provides role-based dashboards for requesters, IT staff, and administrators, with tools to assign and track incidents, manage status updates, notify users of resolutions, and review an audit history of all actions. It is designed to streamline IT support processes, improve response times, and enhance user satisfaction.',
