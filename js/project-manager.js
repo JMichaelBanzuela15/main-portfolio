@@ -20,10 +20,10 @@ class ProjectManager {
             {
                 id: '6',
                 title: 'Scrap Paws - Multiplayer Cat Brawler (Beta)',
-                description: 'An MMORPG-style 3D chibi cat world. Create and customize your own fighter, hang out and meet other players in a shared online lobby, play mini-games, or battle with MMA combos, judo throws, takedowns, blocks and dodges. Climb the leaderboard and make a name for your cat.',
+                description: 'An MMORPG-style 3D chibi cat world. Customize your own fighter, then chill with other players in the online lobby, join tournaments, go head-to-head in 1v1 mode, or test your skills against a Super AI. Play mini-games, climb the leaderboard and make a name for your cat.',
                 image: 'assets/ScrapPaws.png',
                 demoLink: 'https://scrap-paws-game.vercel.app/',
-                technologies: ['TypeScript', 'Babylon.js', 'Vite', 'Supabase', '3D', 'Multiplayer'],
+                technologies: ['TypeScript', 'Babylon.js', 'Vite', 'Supabase', 'WebRTC', 'Cloudflare TURN', 'Vercel', '3D', 'Multiplayer'],
                 category: 'web',
                 createdAt: new Date('2026-12-01').toISOString()
             },
