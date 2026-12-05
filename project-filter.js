@@ -33,10 +33,7 @@ class ProjectFilter {
                     <button class="filter-btn active category-all" data-category="all">All Projects</button>
                     <button class="filter-btn category-web" data-category="web">Web Apps</button>
                     <button class="filter-btn category-mobile" data-category="mobile">Mobile</button>
-                    <button class="filter-btn category-desktop" data-category="desktop">Desktop</button>
-                    <button class="filter-btn category-api" data-category="api">API</button>
-                    <button class="filter-btn category-other" data-category="other">Other</button>
-                    <button class="filter-btn category-experience" data-category="experience">Experience</button>
+                    <button class="filter-btn category-game" data-category="game">Game Development</button>
                 </div>
                 <div class="project-count" id="project-count"></div>
             </div>
@@ -159,6 +156,7 @@ class ProjectFilter {
                 description: description,
                 technologies: techBadges,
                 category: category,
+                alsoIn: card.dataset.alsoIn || '',
                 searchText: `${title} ${description} ${techBadges.join(' ')}`.toLowerCase()
             };
         });
@@ -182,7 +180,8 @@ class ProjectFilter {
                     project.title.toLowerCase().includes('experience')
                 );
             } else {
-                filtered = filtered.filter(project => project.category === this.currentFilter);
+                filtered = filtered.filter(project =>
+                    project.category === this.currentFilter || project.alsoIn === this.currentFilter);
             }
         }
 

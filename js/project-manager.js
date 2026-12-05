@@ -24,7 +24,8 @@ class ProjectManager {
                 image: 'assets/ScrapPaws.png',
                 demoLink: 'https://scrap-paws-game.vercel.app/',
                 technologies: ['TypeScript', 'Babylon.js', 'Vite', 'Supabase', 'WebRTC', 'Cloudflare TURN', 'Vercel', '3D', 'Multiplayer'],
-                category: 'mobile',
+                category: 'game',
+                alsoIn: 'mobile',
                 createdAt: new Date('2026-12-01').toISOString()
             },
             {
@@ -159,7 +160,7 @@ class ProjectManager {
             </small>` : '';
 
         return `
-            <div class="project-card" data-index="${index}" data-category="${project.category || 'other'}" style="animation-delay: ${index * 0.1}s;">
+            <div class="project-card" data-index="${index}" data-category="${project.category || 'other'}" data-also-in="${project.alsoIn || ''}" style="animation-delay: ${index * 0.1}s;">
                 <div class="project-image">
                     ${imageElement}
                 </div>
@@ -183,6 +184,7 @@ class ProjectManager {
         const icons = {
             web: 'fas fa-globe',
             mobile: 'fas fa-mobile-alt',
+            game: 'fas fa-gamepad',
             desktop: 'fas fa-desktop',
             api: 'fas fa-server',
             other: 'fas fa-cogs'
@@ -194,6 +196,7 @@ class ProjectManager {
         const names = {
             web: 'Web App',
             mobile: 'Mobile App',
+            game: 'Game Development',
             desktop: 'Desktop App',
             api: 'API/Backend',
             other: 'Other'
