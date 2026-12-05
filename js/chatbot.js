@@ -16,10 +16,10 @@ const portfolioData = {
     'Postman, callbacks, credentials, mTLS, and partner connectivity'
   ],
   skills: {
-    frontend: ['HTML5', 'CSS3', 'JavaScript', 'React'],
-    backend: ['Node.js', 'Python', 'PHP/Laravel'],
-    database: ['SQL', 'MySQL', 'MongoDB'],
-    tools: ['Git/GitHub', 'Postman', 'SQLyog', 'Figma', 'Vercel', 'InfinityFree']
+    frontend: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Babylon.js', 'Vite'],
+    backend: ['Node.js', 'Express', 'Python', 'PHP/Laravel', 'WebRTC'],
+    database: ['SQL', 'MySQL', 'MongoDB', 'Supabase'],
+    tools: ['Git/GitHub', 'Postman', 'SQLyog', 'Figma', 'Vercel', 'InfinityFree', 'Cloudflare TURN']
   },
   projects: [
     {
