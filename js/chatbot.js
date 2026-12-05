@@ -23,6 +23,16 @@ const portfolioData = {
   },
   projects: [
     {
+      title: 'Scrap Paws',
+      description: 'An online multiplayer 3D cat game with a lobby, tournaments, 1v1 mode, a Super AI opponent, and mini-games.',
+      technologies: ['TypeScript', 'Babylon.js', 'Vite', 'Supabase', 'WebRTC', 'Cloudflare TURN', 'Vercel']
+    },
+    {
+      title: 'IncidentFlow',
+      description: 'A web-based IT incident management system with role-based dashboards, assignment, status tracking, and audit history.',
+      technologies: ['React', 'JavaScript', 'Node.js', 'Express', 'MySQL']
+    },
+    {
       title: 'Workout Simulation for Nelstar and Adam Fitness Gym',
       description: 'A web-based fitness platform for simulating workout routines, viewing exercise techniques, and tracking virtual progress.',
       technologies: ['HTML5', 'CSS', 'JavaScript', 'PHP', 'MySQL']
@@ -39,7 +49,7 @@ const portfolioData = {
     },
     {
       title: 'Kinsenas App',
-      description: 'The portfolio lists this project, but does not yet include a project description.',
+      description: 'A personal budgeting app for tracking expenses, monitoring the remaining budget, and building saving habits.',
       technologies: ['HTML5', 'CSS', 'JavaScript', 'React', 'Node.js', 'MongoDB']
     }
   ]
@@ -392,24 +402,24 @@ function getAssistantResponse(message) {
       tl: `Kasama sa technical support ni John ang pag-troubleshoot ng banking API at system issues, pag-check ng logs at transaction data, at support sa UAT at production environments.`
     },
     SKILLS: {
-      en: `The portfolio lists HTML5, CSS3, JavaScript, React, Node.js, Python, PHP/Laravel, SQL, MySQL, MongoDB, Git/GitHub, Postman, and SQLyog. It also describes experience with Linux, Bash, and API troubleshooting.`,
-      tl: `Nakalista sa portfolio ang HTML5, CSS3, JavaScript, React, Node.js, Python, PHP/Laravel, SQL, MySQL, MongoDB, Git/GitHub, Postman, at SQLyog. Nabanggit din ang experience sa Linux, Bash, at API troubleshooting.`
+      en: `The portfolio lists HTML5, CSS3, JavaScript, TypeScript, React, Babylon.js, Vite, Node.js, Express, Python, PHP/Laravel, WebRTC, SQL, MySQL, MongoDB, Supabase, Git/GitHub, Cloudflare TURN, Postman, and SQLyog. It also describes experience with Linux, Bash, and API troubleshooting.`,
+      tl: `Nakalista sa portfolio ang HTML5, CSS3, JavaScript, TypeScript, React, Babylon.js, Vite, Node.js, Express, Python, PHP/Laravel, WebRTC, SQL, MySQL, MongoDB, Supabase, Git/GitHub, Cloudflare TURN, Postman, at SQLyog. Nabanggit din ang experience sa Linux, Bash, at API troubleshooting.`
     },
     LINUX: {
       en: `The portfolio lists Linux as part of John's technical background and also mentions Bash, logs, and system troubleshooting. It doesn't describe a specific Linux administration project.`,
       tl: `Nakalista sa portfolio ang Linux sa technical background ni John, pati Bash, logs, at system troubleshooting. Wala itong inilalarawang partikular na Linux administration project.`
     },
     DATABASE: {
-      en: `The portfolio lists SQL, MySQL, and MongoDB, and describes database management and transaction investigation as part of John's IT background.`,
-      tl: `Nakalista sa portfolio ang SQL, MySQL, at MongoDB. Binabanggit din ang database management at transaction investigation sa IT background ni John.`
+      en: `The portfolio lists SQL, MySQL, MongoDB, and Supabase, and describes database management and transaction investigation as part of John's IT background.`,
+      tl: `Nakalista sa portfolio ang SQL, MySQL, MongoDB, at Supabase. Binabanggit din ang database management at transaction investigation sa IT background ni John.`
     },
     BACKEND: {
-      en: `John lists Node.js, Python, and PHP/Laravel among his backend technologies. His portfolio also describes backend troubleshooting, API operations, and database work.`,
-      tl: `Nakalista kay John ang Node.js, Python, at PHP/Laravel para sa backend. Nabanggit din sa portfolio ang backend troubleshooting, API operations, at database work.`
+      en: `John lists Node.js, Express, Python, PHP/Laravel, and WebRTC among his backend technologies. His portfolio also describes backend troubleshooting, API operations, and database work.`,
+      tl: `Nakalista kay John ang Node.js, Express, Python, PHP/Laravel, at WebRTC para sa backend. Nabanggit din sa portfolio ang backend troubleshooting, API operations, at database work.`
     },
     PROJECTS: {
-      en: `Featured projects are the Workout Simulation for Nelstar and Adam Fitness Gym, Sampayan Weather Checker, Logs Parser, and Kinsenas App. The portfolio shows each project's technologies; Kinsenas doesn't have a description yet.`,
-      tl: `Featured projects ang Workout Simulation for Nelstar and Adam Fitness Gym, Sampayan Weather Checker, Logs Parser, at Kinsenas App. Nakalista sa portfolio ang technologies ng mga ito; wala pang description ang Kinsenas.`
+      en: `Featured projects are Scrap Paws, IncidentFlow, the Workout Simulation for Nelstar and Adam Fitness Gym, Sampayan Weather Checker, Logs Parser, and Kinsenas App. The portfolio shows each project's technologies.`,
+      tl: `Featured projects ang Scrap Paws, IncidentFlow, Workout Simulation for Nelstar and Adam Fitness Gym, Sampayan Weather Checker, Logs Parser, at Kinsenas App. Nakalista sa portfolio ang technologies ng mga ito.`
     },
     EDUCATION: {
       en: `The portfolio text available here doesn't include education details or identify a capstone project. You can open the resume using the Preview Resume button for more information.`,

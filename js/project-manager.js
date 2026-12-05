@@ -19,12 +19,12 @@ class ProjectManager {
         return [
             {
                 id: '6',
-                title: 'Scrap Paws - Multiplayer Cat Brawler (Beta)',
+                title: 'Scrap Paws - Online Multiplayer Cat Game (Beta)',
                 description: 'An MMORPG-style 3D chibi cat world. Customize your own fighter, then chill with other players in the online lobby, join tournaments, go head-to-head in 1v1 mode, or test your skills against a Super AI. Play mini-games, climb the leaderboard and make a name for your cat.',
                 image: 'assets/ScrapPaws.png',
                 demoLink: 'https://scrap-paws-game.vercel.app/',
                 technologies: ['TypeScript', 'Babylon.js', 'Vite', 'Supabase', 'WebRTC', 'Cloudflare TURN', 'Vercel', '3D', 'Multiplayer'],
-                category: 'web',
+                category: 'mobile',
                 createdAt: new Date('2026-12-01').toISOString()
             },
             {
@@ -41,8 +41,6 @@ class ProjectManager {
                 title: 'Workout Simulation for Nelstar and Adam Fitness Gym',
                 description: 'A web-based fitness platform that lets users simulate personalized workout routines, view exercise techniques, and track virtual progress, combining fitness expertise with modern web technologies to boost engagement and motivation.',
                 image: 'assets/nelstar.png', // Make sure this file exists in your public folder
-                demoLink: 'https://your-demo-link.com', // Replace with actual demo link
-                codeLink: 'https://github.com/yourusername/nelstar-gym', // Replace with actual repo link
                 technologies: ['Html5', 'CSS', 'JavaScript', 'PHP', 'MySQL'],
                 category: 'web',
                 createdAt: new Date('2025-03-15').toISOString()
@@ -53,7 +51,6 @@ class ProjectManager {
                 description: 'Real-time weather updates and forecasts for any location (Mini Project).',
                 image: 'assets/laundry.png', // Add your project image
                 demoLink: 'https://sampay.vercel.app/',
-                codeLink: 'https://github.com/yourusername/crypto-tracker',
                 technologies: ['HTML5', 'CSS', 'JavaScript', 'Weather API'],
                 category: 'web',
                 createdAt: new Date('2024-04-10').toISOString()
@@ -63,8 +60,6 @@ class ProjectManager {
                 title: 'Logs Parser',
                 description: 'A log-reading tool for pasting or uploading SQL logs, filtering entries by type and date, and exporting results. (This is a mini project for my personal use so my work will be easier.) that helps developers and system administrators analyze and manage SQL logs efficiently, providing insights into database performance and issues.',
                 image: 'assets/LOGS parser.png',
-                demoLink: 'https://sampay.vercel.aapp/',
-                codeLink: 'https://github.com/yourusername/crypto-tracker#',
                 technologies: ['HTML5', 'CSS', 'JavaScript', 'PHP', 'MySQL'],
                 category: 'web'
             },
@@ -73,8 +68,6 @@ class ProjectManager {
                 title: 'Kinsenas App',
                 description: 'A personal budgeting app that helps users track expenses, monitor their remaining budget, and build better saving habits. KinsenasPH includes a spending dashboard, daily savings progress, budget tips, and savings goals with progress tracking.',
                 image: 'assets/Kinsenas.png',
-                demoLink: 'https://sampay.vercel.aapp/#',
-                codeLink: '#https://github.com/yourusername/crypto-tracker#',
                 technologies: ['HTML5', 'CSS', 'JavaScript', 'React', 'Node.js', 'MongoDB'],
                 category: 'mobile'
             },
